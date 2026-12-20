@@ -1,22 +1,26 @@
-BEYOND THE SKY — WEBSITE FILES
+BEYOND THE SKY — WEBSITE PROJECT
 
-How to open:
-1. Extract this ZIP file.
+PROJECT FILES
+- index.html — Home
+- stargazing.html — Stargazing
+- solar-system.html — Solar System
+- comets-asteroids.html — Comets & Asteroids
+- explorers.html — Space Explorers
+- about.html — About Us
+- contact.html — Contact Us
+- style.css — shared website design
+- images/ — local photographs and space images
+
+HOW TO OPEN
+1. Extract the ZIP file.
 2. Open the extracted folder in Visual Studio Code.
 3. Open index.html in a browser.
 
-Project structure:
-- 7 HTML files: one for each webpage.
-- style.css: controls the website colours, layout, and design.
-- images folder: contains the website pictures saved on your computer.
+VIVA NOTES
+- HTML5 provides the structure and content of each page.
+- CSS3 controls the colours, typography, spacing, image presentation, cards and responsive layout.
+- The navigation links connect all seven pages.
+- Images are stored in the local images folder.
+- The project uses HTML and CSS only; it does not use JavaScript.
 
-Easy viva explanation:
-- HTML creates the content and structure of each webpage.
-- CSS controls the colours, fonts, spacing, buttons, and layout.
-- The navigation links connect the seven pages.
-- The navigation bar stays at the top while the page scrolls.
-- The images are stored locally in the images folder, so they do not need an internet connection.
-
-The page topics, wording, layout, colour theme, and original CSS design have been kept.
-The HTML has only been formatted to make it easier to read, and repeated online image links
-have been replaced with separate local space pictures.
+All original page topics and written content have been retained. Image paths were matched to the image files included in this project, and the shared stylesheet was cleaned up and redesigned for a consistent dark space theme.
